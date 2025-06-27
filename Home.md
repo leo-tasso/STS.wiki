@@ -1,5 +1,6 @@
 Notes: 
-* tested dual viewpoints, 
+* tested dual viewpoints
 * bounds and domains propagations. 39s vs 2.1 m
 * different search strategy first home then away (maybe not mention)
 * try swapping weeks and periods in search strategy annotations
+* tested CP version with matches ids with domain in 1..num_slots as variables (better for n=12, no improvement for n=14)
